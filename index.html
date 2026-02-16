@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hustad Honning – Ekte norsk honning & boken «Birøkterens år»</title>
+  <meta name="description" content="Hustad Honning – småskala, rå og uoppvarmet norsk honning fra Oslo-området. Bestill honning og les mer om boken «Birøkterens år»." />
+  <meta name="author" content="Hustad Honning" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hjem">
+        <img src="/assets/logo.svg" alt="Hustad Honning" />
+        <span>Hustad Honning</span>
+      </a>
+      <nav class="main-nav" aria-label="Hovedmeny">
+        <a href="#hjem">Hjem</a>
+        <a href="#honning">Honning</a>
+        <a href="#bok">Boken</a>
+        <a href="#galleri">Galleri</a>
+        <a href="#om">Om</a>
+        <a href="#kontakt">Kontakt</a>
+        <a class="btn btn-primary" href="#butikk">Kjøp nå</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Åpne/lukk meny" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hjem" class="hero">
+      <div class="container grid-2">
+        <div>
+          <h1>Ekte norsk honning – rett fra kuben</h1>
+          <p>Småskala, rå og uoppvarmet honning høstet med omsorg. Oppdag sesongens smaker og lær om birøktens rytme i boken <em>«Birøkterens år»</em>.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#butikk">Se produkter</a>
+            <a class="btn" href="#bok">Om boken</a>
+          </div>
+          <ul class="trust">
+            <li>🐝 Rå & ufiltrert</li>
+            <li>🌿 Bærekraftig birøkt</li>
+            <li>🇳🇴 Håndlaget i Norge</li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <img class="jar" src="/assets/uploads/honning1.svg" alt="Hustad Honning glass"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="honning" class="section">
+      <div class="container">
+        <h2>Honning</h2>
+        <p>Hver sesong gir unike smaksnyanser – fra blomstereng om våren til lind og bringebær om sommeren. Vi slynger skånsomt for å bevare aroma og enzymer.</p>
+        <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="bok" class="section alt">
+      <div class="container grid-2 v-center">
+        <div>
+          <h2>Boken «Birøkterens år»</h2>
+          <p>
+            En stille vårmorgen åpner årets bisesong. En grønn kube står i gresset, klar for den første inspeksjonen etter vinteren – og slik starter et år fylt av håp, undring og små seire.
+          </p>
+          <p>
+            <em>Birøkterens år</em> er mer enn historier om bier og honning. Det er en personlig reise fra kontorliv til bigård, om naturens rytmer, fellesskap, ansvar og muligheter i en verden i endring. Gjennom hverdagsnære øyeblikk følger du veien fra vinterens stillhet til vårens summing, med praktisk arbeid, nye vennskap, gleder og skuffelser – og innsikt fra økologisk jordbruk og naturvern.
+          </p>
+          <p class="muted"><strong>Om forfatteren:</strong> Markus Lohne Hustad (f. 1988) har arbeidet med bærekraftig jordbruk i Norsk Bonde- og Småbrukarlag, Økologisk Norge og Framtiden i våre hender, og som gartner i Tveten Andelslandbruk. Utdannet fra NMBU og Universitetet i Innlandet. Birøkter på syvende sesong.</p>
+          <a class="btn btn-primary" href="#butikk">Kjøp boken</a>
+        </div>
+        <div>
+          <img class="book" src="/assets/uploads/bokforside.svg" alt="Bokomslag Birøkterens år"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="galleri" class="section">
+      <div class="container">
+        <h2>Fra kube til glass</h2>
+        <div class="gallery">
+          <img src="/assets/uploads/galleri_1.svg" alt="Bier på tavle"/>
+          <img src="/assets/uploads/galleri_2.svg" alt="Kuber og arbeid"/>
+          <img src="/assets/uploads/galleri_3.svg" alt="Flygeåpning"/>
+          <img src="/assets/uploads/galleri_4.svg" alt="Honningtavle"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="butikk" class="section">
+      <div class="container">
+        <h2>Nettbutikk</h2>
+        <p>Legg til varer i handlekurven og gå til kassen når du er klar. Betaling kan settes opp via Stripe Checkout – bytt ut lenken under når kontoen er klar.</p>
+        <div class="cart">
+          <div>
+            <h3>Handlekurv</h3>
+            <div id="cartItems" class="cart-items" aria-live="polite"></div>
+            <div class="cart-summary">
+              <span>Delsum</span>
+              <strong id="cartSubtotal">0 kr</strong>
+            </div>
+            <button class="btn btn-primary" id="checkoutBtn">Gå til betaling</button>
+            <p class="hint">(Demo) Kassen peker til en eksempel-lenke. Bytt til din Stripe Checkout URL.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="om" class="section alt">
+      <div class="container grid-2 v-center">
+        <div>
+          <h2>Om Hustad Honning</h2>
+          <p>Jeg driver småskala birøkt i Oslo-området. Målet er å ta vare på biene, naturen og smaken – og å dele gleden gjennom glassene og historiene.</p>
+          <dl class="facts">
+            <div><dt>Etablering</dt><dd>2026</dd></div>
+            <div><dt>Sted</dt><dd>Oslo-området</dd></div>
+            <div><dt>Metode</dt><dd>Skånsom slynging, lav varme, null tilsetninger</dd></div>
+          </dl>
+        </div>
+        <div>
+          <img class="apiary" src="/assets/uploads/om_sittende.svg" alt="Birøkter i bigården"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section">
+      <div class="container grid-2 v-center">
+        <div>
+          <h2>Kontakt</h2>
+          <p>Har du spørsmål om honningen, boken eller leveranser til butikker? Send meg en melding så svarer jeg så fort jeg kan.</p>
+          <form id="contactForm" class="contact-form" netlify>
+            <input type="hidden" name="form-name" value="kontakt" />
+            <label>Navn<input name="navn" required/></label>
+            <label>E-post<input type="email" name="epost" required/></label>
+            <label>Melding<textarea name="melding" rows="5" required></textarea></label>
+            <button class="btn btn-primary" type="submit">Send</button>
+          </form>
+          <p class="hint">Du kan koble skjemaet til Netlify, Formspree eller e-post.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Følg reisen</h3>
+          <ul class="social">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Nyhetsbrev</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <img src="/assets/logo.svg" alt="Hustad Honning" width="28" height="28"/>
+        <span>Hustad Honning</span>
+      </div>
+      <small>© 2026 Hustad Honning. Alle rettigheter forbeholdt.</small>
+      <nav class="footer-nav">
+        <a href="#kontakt">Kontakt</a>
+        <a href="#">Personvern</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>
